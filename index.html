@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Advanced Comment System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Comment Section</h2>
+
+<input type="text" id="commentInput" placeholder="Write comment...">
+<input type="text" id="cityInput" placeholder="Enter city">
+<button onclick="addComment()">Post</button>
+
+<div id="comments"></div>
+
+<hr>
+
+<h2>Video Section</h2>
+<button onclick="downloadVideo()">Download Video</button>
+<button onclick="buyPremium()">Buy Premium</button>
+
+<br><br>
+<video id="video" width="300" controls>
+  <source src="sample.mp4" type="video/mp4">
+</video>
+
+<br><br>
+<button onclick="sendOTP()">Login (Send OTP)</button>
+
+<script src="script.js"></script>
+</body>
+</html>
